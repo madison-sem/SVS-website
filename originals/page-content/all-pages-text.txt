@@ -1,0 +1,562 @@
+
+##### site/animals.html | Our Animals — Saddlerock Vineyards & Safari | 
+--- section 0 theme=black h=['vertical-alignment--middle', 'has-background', 'black']
+  IMG https://images.squarespace-cdn.com/content/v1/68ec37393a746b2f1caaa3ce/003fadb6-32c4-42e6-9be7-74e6ea09b221/DSC03432.jpg | 
+  h1 the animals
+--- section 1 theme=white h=['horizontal-alignment--center', 'vertical-alignment--middle', 'white']
+  h1 OUR SADDLEROCK crew
+  h1 OUR SADDLEROCK crew OUR SADDLEROCK crew
+  p Meet the cast of Saddlerock Safari. It’s not just a tour. It’s a meet and greet with the funniest, furriest ad most photogenic crew in Texas
+  p Around here the animals have bigger personalities than the guides (and often better hair)
+  A /tours | MEET THEM IN PERSON
+--- section 2 theme=white h=['horizontal-alignment--center', 'vertical-alignment--middle', 'white']
+  IMG https://images.squarespace-cdn.com/content/v1/68ec37393a746b2f1caaa3ce/0510e9ad-39f3-481c-92ee-880a46c03545/1.png | 
+  h4 longhorn
+  IMG https://images.squarespace-cdn.com/content/v1/68ec37393a746b2f1caaa3ce/b4d70ea8-57fe-44c5-971c-ed0350eb231a/2.png | 
+  h4 bison
+  IMG https://images.squarespace-cdn.com/content/v1/68ec37393a746b2f1caaa3ce/bc37f7bf-507e-4e46-aa02-e36e0d46b81a/3.png | 
+  h4 zebra
+  IMG https://images.squarespace-cdn.com/content/v1/68ec37393a746b2f1caaa3ce/40651a45-174d-40e6-bef0-4d67d6b6be24/6.png | 
+  h4 mule
+  IMG https://images.squarespace-cdn.com/content/v1/68ec37393a746b2f1caaa3ce/3d09eea9-e1db-4138-8e16-d0c24165cd5b/4.png | 
+  h4 water buffalo
+  IMG https://images.squarespace-cdn.com/content/v1/68ec37393a746b2f1caaa3ce/8a86e716-7f40-4017-a7ff-eb5471baa110/5.png | 
+  h4 alpaca
+  IMG https://images.squarespace-cdn.com/content/v1/68ec37393a746b2f1caaa3ce/ec0e49fd-1509-40af-b6ef-826588bd4950/7.png | 
+  h4 bongo
+  IMG https://images.squarespace-cdn.com/content/v1/68ec37393a746b2f1caaa3ce/2bd8e8cf-efed-4c39-b2b7-b934a8cf24d0/8.png | 
+  h4 axis
+  IMG https://images.squarespace-cdn.com/content/v1/68ec37393a746b2f1caaa3ce/4925f9be-573c-4eaa-87ea-fcfb07b7af6e/9.png | 
+  h4 blackbuck
+  IMG https://images.squarespace-cdn.com/content/v1/68ec37393a746b2f1caaa3ce/777f43de-5199-4e1e-9fe0-59a2170f32c3/10.png | 
+  h4 eland
+  IMG https://images.squarespace-cdn.com/content/v1/68ec37393a746b2f1caaa3ce/198f0633-af85-408c-ab69-afca59ef2c4d/11.png | 
+  h4 springbok
+  IMG https://images.squarespace-cdn.com/content/v1/68ec37393a746b2f1caaa3ce/e6c5a630-6c45-4990-926b-3441a9c717e3/12.png | 
+  h4 emu
+  IMG https://images.squarespace-cdn.com/content/v1/68ec37393a746b2f1caaa3ce/5f003b91-a035-4b83-8dad-78f0ff338753/13.png | 
+  h4 nyala
+  IMG https://images.squarespace-cdn.com/content/v1/68ec37393a746b2f1caaa3ce/e2415079-b25e-40c2-bc83-c4e1772d4790/scimbok.png | 
+  h4 scimbok
+  IMG https://images.squarespace-cdn.com/content/v1/68ec37393a746b2f1caaa3ce/6f959b00-1de4-40cc-bb0e-bff98fd00247/15.png | 
+  h4 kudu
+  IMG https://images.squarespace-cdn.com/content/v1/68ec37393a746b2f1caaa3ce/2ad3ab8c-c2ea-4f6a-b417-0a19671399f3/16.png | 
+  h4 arabian oryx
+  IMG https://images.squarespace-cdn.com/content/v1/68ec37393a746b2f1caaa3ce/1eed22c4-3ecd-40a4-ae16-ca0a83aee752/17.png | 
+  h4 addax
+  IMG https://images.squarespace-cdn.com/content/v1/68ec37393a746b2f1caaa3ce/c6bfb6f1-0bcb-4871-aa85-f46bd07c9c76/18.png | 
+  h4 ostritch
+  IMG https://images.squarespace-cdn.com/content/v1/68ec37393a746b2f1caaa3ce/4a2aa43c-fcd1-49f4-99b0-d2d686f2e950/19.png | 
+  h4 scimitar oryx
+  IMG https://images.squarespace-cdn.com/content/v1/68ec37393a746b2f1caaa3ce/92582aa3-df53-4b00-b55e-a99d802d1b45/20.png | 
+  h4 wildebeast
+  IMG https://images.squarespace-cdn.com/content/v1/68ec37393a746b2f1caaa3ce/ab833556-dcfc-41b6-8101-0bdf13503056/21.png | 
+  h4 thompson gazelle
+  IMG https://images.squarespace-cdn.com/content/v1/68ec37393a746b2f1caaa3ce/b0f399e1-fdf2-44e2-964e-9dbf9c78daec/22.png | 
+  h4 gemsbok
+  IMG https://images.squarespace-cdn.com/content/v1/68ec37393a746b2f1caaa3ce/84021c1d-965a-491f-bab8-b91a3a0fdac9/23.png | 
+  h4 giraffe
+  IMG https://images.squarespace-cdn.com/content/v1/68ec37393a746b2f1caaa3ce/94ab61af-dc04-4a25-8c79-425b33036e3d/24.png | 
+  h4 mini mule
+  IMG https://images.squarespace-cdn.com/content/v1/68ec37393a746b2f1caaa3ce/005d6b0f-4feb-4f21-b067-756e169a4523/25.png | 
+  h4 miniature pony
+  IMG https://images.squarespace-cdn.com/content/v1/68ec37393a746b2f1caaa3ce/25071eb5-8073-4fb2-80aa-e06f6f2e0659/26.png | 
+  h4 brahman cow
+  IMG https://images.squarespace-cdn.com/content/v1/68ec37393a746b2f1caaa3ce/7960c543-89a0-4f17-b4c4-df22ec9812e8/27.png | 
+  h4 Z-Donk or Zonkey
+
+##### site/blog.html | Blog — Saddlerock Vineyards & Safari | 
+--- section 0 theme= h=['page-section', 'cdk-section', 'full-bleed-section']
+  h1 Perfect Day in the Wild: Why Saddlerock Vineyards & Safari Is DFW’s New Favorite Family Escape
+  A /blog/blog-page | Perfect Day in the Wild: Why Saddlerock Vineyards & Safari Is DFW’s New Favorite
+  A /blog/blog-page | Read More
+
+##### site/blog_blog-page.html | Perfect Day in the Wild: Why Saddlerock Vineyards & Safari Is DFW’s New Favorite Family Escape — Saddlerock Vineyards & Safari | 
+--- section 0 theme= h=['page-section', 'cdk-section', 'full-bleed-section']
+  h1 Perfect Day in the Wild: Why Saddlerock Vineyards & Safari Is DFW’s New Favorite Family Escape
+  A /blog?author=66616d5e4bf6f920ff8c0c98 | Madison Semler
+  p If you’ve lived in Dallas–Fort Worth long enough, you know the weekend question all too well: “What should we do that’s fun, outdoors, and actually different?”
+  p Families want something kid‑friendly.
+  p Couples want something romantic.
+  p Friends want something Instagrammable.
+  p And everyone wants something close enough that it doesn’t feel like a road trip.
+  p That’s exactly why Saddlerock Vineyards & Safari has become one of the most talked‑about hidden gems near DFW, a place where wine tasting meets wildlife, where kids can feed friendly animals, and where adults can unwind with a glass of Texas wine under the open sky.
+  p It’s the kind of experience that feels like a getaway without ever leaving North Texas.
+  p ---
+  p 🍇 For the Adults: Wine Tasting With a View
+  p Searches for “best wineries near Dallas” and “North Texas wine tasting” are at an all‑time high, and for good reason. People want an elevated experience without the long drive to Fredericksburg.
+  p At Saddlerock Vineyards & Safaris, guests can enjoy:
+  p • Curated wine flights
+  p • Relaxed outdoor seating
+  p • Scenic vineyard views
+  p • Photo‑worthy safari backdrops
+  p It’s the perfect setting for:
+  p • Date days
+  p • Girls’ outings
+  p • Birthday celebrations
+  p •Unique Bachelorette experiences
+  p • “Just because” afternoons
+  p And unlike many wineries, you don’t have to choose between wine and family time, you can have both.
+  p ---
+  p 🦒 For the Kids: A Safari Adventure They’ll Never Forget
+  p One of the most searched phrases in DFW right now is “family activities near me” and parents are craving something beyond the usual playgrounds and indoor play spaces.
+  p That’s where the safari comes in.
+  p Kids can:
+  p • Meet and feed animals
+  p • Ride through the property on guided tours
+  p • Learn about wildlife in a hands‑on, memorable way
+  p • Take photos with giraffes, zebras ostriches, and more
+  p It’s interactive, safe, and designed to make even the littlest explorers feel like they’re on a real adventure.
+  p 🌤️ For Everyone: A Unique Outdoor Experience
+  A /blog?author=66616d5e4bf6f920ff8c0c98 | Madison Semler
+
+##### site/cart.html | Saddlerock Vineyards & Safari | 
+--- section 0 theme=None h=['container']
+
+##### site/contact.html | Contact — Saddlerock Vineyards & Safari | 
+--- section 0 theme=white h=['horizontal-alignment--center', 'vertical-alignment--middle', 'white']
+  h1 still have questions?
+
+##### site/faqs.html | FAQ's — Saddlerock Vineyards & Safari | 
+--- section 0 theme=black h=['vertical-alignment--middle', 'has-background', 'black']
+  IMG https://images.squarespace-cdn.com/content/v1/68ec37393a746b2f1caaa3ce/28f9efbe-e447-4f77-bd17-c0101aac2740/DSC03885.jpg | 
+  h1 FAQ
+--- section 1 theme= h=['content-width--wide', 'horizontal-alignment--center', 'vertical-alignment--middle']
+  h1 Frequently asked questions
+  h1 Frequently asked questions Frequently asked questions
+  li Contacting us We do not currently operate a phone line. For assistance, please reach out to us at support@saddlerocksafaris.com . Our team regularly monitors this inbox and will respond as promptly as possible.
+  h3 Contacting us
+  button Contacting us
+  A mailto:support@saddlerocksafaris.com | support@saddlerocksafaris.com
+  A None | . Our team regularly monitors
+  li Tour Overview We offer two unique experiences designed to suit every type of guest. The Family-Friendly Tour follows the same route as our classic experience and welcomes guests under 21 years of age. Children 2 and under are considered lap children and do not require their own seat or ticket. Children aged 2 and older will need their own ticket to participate. The Adults-Only Tour is reserved for guests 21 and over and includes wine tastings throughout the experience. Please ensure you are booking the correct tour type when making your reservation. Private tours may be arranged with a minimum of two weeks’ advance notice . Custom tour requests can be submitted to support@saddlerocksafaris.com for review and scheduling. Private truck pricing starts at $1,170 per truck before tax + 10% gratuity and can accommodate up to 20 guests . Enjoy sunset private tours available 4:45pm-6:45pm Friday, Saturday & Sundays
+  h3 Tour Overview
+  button Tour Overview
+  A mailto:support@saddlerocksafaris.com?subject=Private%20Tour%20Inquiry | support@saddlerocksafaris.com
+  li Where We're Located Our property is located at 137 Olive Branch Road, Brock, Texas 76087 . However, please note that Google Maps may direct guests too far south of our entrance. To ensure accurate navigation, we recommend entering 140 Olive Branch Road, Brock, Texas 76087 into Google Maps. We are located directly across the street from that address. Following these directions will bring you directly to the entrance of Saddlerock for check-in and tour departure.
+  h3 Where We're Located
+  button Where We're Located
+  li Age restrictions Safari vehicles are not compatible with strollers or car seats. Boarding and disembarking the vehicles requires physical movement and may present a risk when holding infants. For the safety of all guests, children must remain seated and supervised by a parent or legal guardian at all times during the tour.
+  h3 Age restrictions
+  button Age restrictions
+  li What to wear Closed-toed shoes are highly recommended. Dress appropriately for the season and check the local forecast before your visit. Bring water, sunscreen, and a hat during warm months, or a jacket and gloves in cooler weather
+  h3 What to wear
+  button What to wear
+  li Cancellation / Reschedule Policy Guests may cancel their reservation up to 7 days before their scheduled tour for a full refund . After that time, tickets become non-refundable . Guests may reschedule their tour at no cost if changes are made at least 72 hours before the scheduled start time. Any rescheduling requests made within 72 hours of the tour are subject to a 50% rescheduling fee (50% of the original ticket price). Guests who do not show up for their scheduled tour forfeit their tickets and are not eligible for a refund .
+  h3 Cancellation / Reschedule Policy
+  button Cancellation / Reschedule Policy
+  li Arrival and Check-in, or running late? Guests must arrive 30 minutes before departure with their entire party to check in, sign waivers, and board the safari vehicles. Waivers are required for all guests and can be completed during the booking process or at check-in. All guests participating in wine tastings must present a valid physical ID (driver’s license or passport). Photocopies or digital versions are not accepted. If you anticipate arriving late, please notify us via email at support@saddlerocksafaris.com as soon as possible. If a team member is available on site, we’ll do our best to meet you and bring you to your tour. However, after a 15-minute grace period , we are unable to make exceptions, and the reservation will be forfeited without refund.
+  h3 Arrival and Check-in, or running late?
+  button Arrival and Check-in, or running late?
+  A mailto:support@saddlerocksafaris.com?subject=Running%20Late | support@saddlerocksafaris.com
+  li Weather Policy Texas weather can be unpredictable, and we make every effort to operate safely and comfortably in changing conditions. Tours will continue to operate in light rain or mild weather , and standard cancellation and rescheduling policies apply . Guests may cancel up to 7 days before their scheduled tour for a full refund , or reschedule at no cost if changes are made at least 72 hours before the tour. If a guest cancels within 7 days of their tour or requests to reschedule within 72 hours , they are not entitled to a refund and are subject to a 50% rescheduling fee (based on the original ticket price). In the event of severe weather or unsafe conditions , Saddlerock reserves the right to delay, postpone, or reschedule tours for the safety of guests and staff. If your tour is affected, our team will contact you directly with rescheduling options. We recommend checking the forecast prior to your visit and dressing appropriately for outdoor conditions.
+  h3 Weather Policy
+  button Weather Policy
+  li Accessability While the main lodge and facilities are wheelchair accessible, safari vehicles are not. Guests requiring accommodation or assistance should contact support@saddlerocksafaris.com in advance of booking so that reasonable arrangements may be explored.
+  h3 Accessability
+  button Accessability
+  A mailto:support@saddlerocksafaris.com | support@saddlerocksafaris.com
+  li Animals and Service Animals We do not allow pets or service animals on our general tours. Our facility is an active ranch with exotic and domestic animals, and outside animals can create safety risks for both guests and wildlife.
+  h3 Animals and Service Animals
+  button Animals and Service Animals
+  li Food and Beverages Guests are welcome to enjoy seating inside the lodge or bring their own picnic to relax outdoors. Please note that we follow a BYOF (Bring Your Own Food) policy similar to our tasting room experience. All guests are fully responsible for anything they bring onto the property, including all picnic items, food, packaging, and trash. Everything brought in must be taken back out with you… nothing may be left behind. Large setups or structures (such as pallets or makeshift tables) are not permitted. Outside alcoholic beverages are not allowed on the property. Wine is available for purchase by the glass or bottle, featuring a curated selection of four wines alongside a limited menu. For the safety of our animals, snacks are permitted inside the lodge only and are not allowed during tours. We appreciate your cooperation in helping us maintain a safe and enjoyable experience for all guests.
+  h3 Food and Beverages
+  button Food and Beverages
+  li Photography Policy Guests are welcome to take photos and videos during tours. If you are requesting a professional photo shoot, please email support@saddlerocksafaris.com . All photo shoot requests are reviewed and approved on a case-by-case basis.
+  h3 Photography Policy
+  button Photography Policy
+  A mailto:support@saddlerocksafaris.com | support@saddlerocksafaris.com
+  li Gift Cards Gift cards are available for purchase and are valid for 365 days from the date of purchase . Each gift card includes a unique voucher code that can be redeemed online toward any available Saddlerock Safari experience. Gift cards are delivered electronically to the email address provided at checkout. They can be used by the recipient to book a tour date of their choice, subject to availability. Gift cards are non-refundable and cannot be replaced if lost or expired. The total value of the gift card includes all taxes and fees , and any remaining balance after redemption can be applied toward future bookings. If you need assistance with purchasing or redeeming a gift card, please contact us at support@saddlerocksafaris.com for help.
+  h3 Gift Cards
+  button Gift Cards
+  A mailto:support@saddlerocksafaris.com?subject=Gift%20Card%20Help | support@saddlerocksafaris.com
+  li Restrooms Restrooms are available at our lodge before tours depart. During the 90 minute tour, guests will have access to restrooms during the 30 minute tasting stop.
+  h3 Restrooms
+  button Restrooms
+  li Safety Note For your safety, please remain seated while the vehicle is in motion, keep hands and arms inside the truck, and follow all instructions from your guide. Guests participate at their own risk, and failure to follow safety rules may result in removal from the tour without refund.
+  h3 Safety Note
+  button Safety Note
+  h1 more questions?
+  A mailto:support@saddlerocksafaris.com? | Contact Us
+
+##### site/gallery.html | Gallery — Saddlerock Vineyards & Safari | 
+--- section 0 theme=white h=['vertical-alignment--middle', 'has-background', 'white']
+  IMG https://images.squarespace-cdn.com/content/v1/68ec37393a746b2f1caaa3ce/90d4c20b-e729-42ce-8ce3-e2837356ee5a/DSC03868.jpg | 
+  h1 GALLERY
+--- section 1 theme= h=['content-width--wide', 'horizontal-alignment--center', 'vertical-alignment--middle']
+  h2 ON SAFARI
+  p Get up close with extraordinary animals in a safe, beautiful environment
+  A /animals | VIEW SAFARI CAST
+  IMG https://images.squarespace-cdn.com/content/v1/68ec37393a746b2f1caaa3ce/17183239-b1f2-4ba5-b16d-fd2a1ec264dd/DSC03795+%281%29.jpg | 
+  IMG https://images.squarespace-cdn.com/content/v1/68ec37393a746b2f1caaa3ce/1360730f-1bbf-4333-9fd0-1342be2d172a/File428.jpg | 
+  IMG https://images.squarespace-cdn.com/content/v1/68ec37393a746b2f1caaa3ce/55389880-af36-4dd1-b26f-3b9f0f106b36/DSC03634.jpg | 
+  IMG https://images.squarespace-cdn.com/content/v1/68ec37393a746b2f1caaa3ce/c2d70103-d636-47b7-b78c-612c16ba77d8/DSC03964.jpg | 
+--- section 2 theme= h=['content-width--wide', 'horizontal-alignment--center', 'vertical-alignment--middle']
+  h2 the experience
+  p From memorable moments with friends to private tours and special events
+  A /tours | BOOK YOUR EXPERIENCE
+  IMG https://images.squarespace-cdn.com/content/v1/68ec37393a746b2f1caaa3ce/28ff3cdc-d570-44d3-9c0f-e5008a86a0bd/DSC04850.jpg | 
+  IMG https://images.squarespace-cdn.com/content/v1/68ec37393a746b2f1caaa3ce/9b73e98b-0d77-4fd0-90f1-43548055871d/DSC03530.jpg | 
+  IMG https://images.squarespace-cdn.com/content/v1/68ec37393a746b2f1caaa3ce/04413cf3-3446-48ae-bbff-15c0d250db14/IMG_8265.jpeg | 
+  IMG https://images.squarespace-cdn.com/content/v1/68ec37393a746b2f1caaa3ce/f157053d-45a1-4a9b-aecf-81ef209bac58/IMG_8262.jpeg | 
+--- section 3 theme= h=['content-width--wide', 'horizontal-alignment--center', 'vertical-alignment--middle']
+  h2 stay with us
+  p Private lodging on the property designed for rest, relaxation and adventure.
+  A https://www.airbnb.com/rooms/1041519576089920579?guests=1&adults=1&s=67&unique_share_id=1ce8f226-656c-43b6-8402-f7db06284561&source_impression_id=p3_1778112137_P3XSVPB_mL8pWfEK | BOOK NOW
+  IMG https://images.squarespace-cdn.com/content/v1/68ec37393a746b2f1caaa3ce/ffbc6d74-f1e6-414e-8c3b-592651d6d72b/File009.jpg | 
+  IMG https://images.squarespace-cdn.com/content/v1/68ec37393a746b2f1caaa3ce/7445ee18-6b33-4086-a0d0-a6a8a570d792/File023.jpg | 
+  IMG https://images.squarespace-cdn.com/content/v1/68ec37393a746b2f1caaa3ce/6576dc5a-eb0a-44b5-baf3-02784ca13c7a/File614.jpg | 
+
+##### site/getting-here.html | Getting Here — Saddlerock Vineyards & Safari | 
+--- section 0 theme=black h=['vertical-alignment--middle', 'has-background', 'black']
+  IMG https://images.squarespace-cdn.com/content/v1/68ec37393a746b2f1caaa3ce/1d5d09bf-81a3-474b-a089-1a1d5420dd31/_MG_4522.jpg | 
+  h2 Transportation to Saddlerock Safari
+  A https://safetywheelsride.com/ | Book Your Ride
+--- section 1 theme=white h=['horizontal-alignment--center', 'vertical-alignment--middle', 'white']
+  h2 safety wheels llc
+  p Make your visit to Saddlerock Safari even more enjoyable by letting someone else do the driving. Whether you’re planning a romantic date, celebrating a special occasion, enjoying a wine tasting, or simply want an stress-free ride to and from the safari, our trusted transportation partner has you covered.
+  p We’ve partnered with Safety Wheels LLC⁠ to provide our guests with professional, luxury transportation throughout the Dallas–Fort Worth area. Their fleet includes luxury sedans, SUVs, sprinter vans, limousines, and group transportation, making them the perfect choice for couples, families, and larger groups.
+  IMG https://images.squarespace-cdn.com/content/v1/68ec37393a746b2f1caaa3ce/a5882628-5a94-41bc-8526-1134ba815fd7/logo3.png.webp | 
+--- section 2 theme=light h=['horizontal-alignment--center', 'vertical-alignment--middle', 'light']
+  h1 Exclusive discount
+  p As a Saddlerock Vineyards & Safari guest, you’ll receive 15% off your transportation when booking with Safety Wheels LLC.
+  p Use Promo Code: SAFARI15 or let them know when you schedule !
+--- section 3 theme=white h=['horizontal-alignment--center', 'vertical-alignment--middle', 'white']
+  h3 Why Book with Safety Wheels?
+--- section 4 theme= h=['content-width--wide', 'horizontal-alignment--center', 'vertical-alignment--middle']
+  h3 Reserve Your Transportation with Safety Wheels LLC⁠
+  A https://safetywheelsride.com/ | Book Now
+
+##### site/gift-cards.html | Gift Cards — Saddlerock Vineyards & Safari | 
+--- section 0 theme=black h=['vertical-alignment--middle', 'has-background', 'black']
+  IMG https://images.squarespace-cdn.com/content/v1/68ec37393a746b2f1caaa3ce/bd2b1c40-ed72-43cd-8013-42b76899bf6a/DSC04077.jpg | 
+  h1 gift cards
+--- section 1 theme= h=['content-width--wide', 'horizontal-alignment--center', 'vertical-alignment--middle']
+  h1 GIve the gift of saddlerock
+  h1 GIve the gift of saddlerock GIve the gift of saddlerock
+  p Surprise someone special with the ultimate wine safari experience. When you purchase a gift card, your recipient will receive a voucher they can redeem for their own safari adventure. Choose from options for one or two tickets, or simply increase the quantity in your cart if you’d like to gift more.
+  p Each gift card covers all taxes and fees, so your recipient can book worry-free. They’ll be able to select their own date from the calendar whenever they’re ready. Gift cards are valid for one year from the date of purchase, making them a flexible and unforgettable gift for any occasion.
+--- section 2 theme= h=['content-width--wide', 'horizontal-alignment--center', 'vertical-alignment--middle']
+  h1 Safari Gift Card for One
+  IMG https://images.squarespace-cdn.com/content/v1/68ec37393a746b2f1caaa3ce/ed3da0d4-aef0-487d-8c9a-c04b6d283630/DSC04000.jpg | 
+  p $72.00 + Taxes and Booking Fee
+  A https://saddlerockvineyardsandsafari70.rezdy.com/741226/safari-gift-card-for-one | Buy Now
+  IMG https://images.squarespace-cdn.com/content/v1/68ec37393a746b2f1caaa3ce/150a21b9-8a26-47b7-8886-fd097ef5a066/DSC03559.jpg | 
+  h1 Safari Gift Card for Two
+  p $144.00 + Taxes and Booking Fee
+  A https://saddlerockvineyardsandsafari70.rezdy.com/741943/safari-gift-card-for-two?_gl=1*3kgw7l*_gcl_au*MzA0NTg4MTI1LjE3NjUxMjU0NTQuNTY0OTY5NTE0LjE3NjUzMDAxMjguMTc2NTMwMDMxMw..*_ga*NzAzNjI3NzU1LjE3NjAzMDI3Mzc.*_ga_J7SXS0R0D6*czE3NjUyOTU0NDQkbzUyJGcxJHQxNzY1MzAyNTM5JGo2MCRsMCRoMTg5MzYxODg2Mg.. | Buy Now
+--- section 3 theme=white h=['horizontal-alignment--center', 'vertical-alignment--middle', 'white']
+  h2 Redeem voucher here
+  p Received a gift card? You can redeem it here using your unique voucher code. Enter your code to book your Saddlerock Safari experience and choose the date that works best for you.
+  A https://saddlerockvineyardsandsafari70.rezdy.com/redeem | Redeem Voucher
+
+##### site/home.html | Saddlerock Vineyards & Safari | Explore, Taste, Discover — Book Your Safari | Experience a unique blend of wine, wildlife, and scenic landscapes at Saddlerock Vineyards & Safari. Book a guided tour for unforgettable adventures today.
+--- section 0 theme=dark h=['horizontal-alignment--center', 'vertical-alignment--bottom', 'dark']
+  h1 texas safari
+  h4 COME JOIN US TODAY
+  h1 & wine luxury
+  p Where wildlife roams and the wine flows, an experience unlike anything else in the Lone Star State
+  A /tours | EXPLORE TOURS
+--- section 1 theme=white h=['horizontal-alignment--center', 'vertical-alignment--middle', 'white']
+  h1 safari vineyard tour
+  h1 safari vineyard tour safari vineyard tour
+--- section 2 theme=white h=['horizontal-alignment--center', 'vertical-alignment--middle', 'white']
+  h4 THE EXPERIENCE
+  h1 SAFARI VINEYARD TOUR
+  p Step aboard our custom safari vehicle for a 90-minute guided adventure through stunning landscapes, California vineyards, and up-close wildlife encounters. Adults can enjoy Saddlerock wine tastings and vineyard stories, while kids sip lemonade and meet incredible animals. Whether you're planning a fun outing with friends or a memorable day with family, every stop offers something unique — blending nature, animals, and great wine into one unforgettable tour.
+  h4 CUSTOM SAFARI VEHICLE  ·   SADDLEROCK WINES  ·  WILDLIFE ENCOUNTERS
+  A /tours | RESERVE YOUR SPOT
+  IMG https://images.squarespace-cdn.com/content/v1/68ec37393a746b2f1caaa3ce/049f239e-9cf4-4d0f-a86a-8ae1ba3b684b/DSC03899.jpg | 
+--- section 3 theme=white h=['horizontal-alignment--center', 'vertical-alignment--middle', 'white']
+  h2 Nature, animals, and great wine. every stop offers something unique, blending the wild and the refined into one unforgettable journey.
+  h4 THE SADDLEROCK SAFARI EXPERIENCE
+--- section 4 theme= h=['content-width--wide', 'horizontal-alignment--center', 'vertical-alignment--middle']
+  IMG https://images.squarespace-cdn.com/content/v1/68ec37393a746b2f1caaa3ce/bcacda88-8144-4ca1-977c-acbd7f490a2f/DSC03398.jpg | 
+  IMG https://images.squarespace-cdn.com/content/v1/68ec37393a746b2f1caaa3ce/2e1a5c8b-24ff-45ed-947b-508125f97d62/DSC03931.jpg | 
+  IMG https://images.squarespace-cdn.com/content/v1/68ec37393a746b2f1caaa3ce/6bc3029b-b55c-4cc5-a986-f7290a5f3bc7/DSC04173.jpg | 
+  IMG https://images.squarespace-cdn.com/content/v1/68ec37393a746b2f1caaa3ce/074daf4f-b3f1-4ce2-a695-522c4b1bcbd3/DSC03764.jpg | 
+  IMG https://images.squarespace-cdn.com/content/v1/68ec37393a746b2f1caaa3ce/f92db591-556c-4f86-a59b-a6bf1c7fbda2/DSC03544.jpg | 
+  IMG https://images.squarespace-cdn.com/content/v1/68ec37393a746b2f1caaa3ce/9737ddd5-a6f5-4ceb-a104-c27f91246c1f/DSC04827.jpg | 
+  IMG https://images.squarespace-cdn.com/content/v1/68ec37393a746b2f1caaa3ce/a231540b-4db7-4fd2-8bc7-b4edc87518a0/DSC03743.jpg | 
+  IMG https://images.squarespace-cdn.com/content/v1/68ec37393a746b2f1caaa3ce/f821c013-206e-4189-9234-88589391ba31/DSC03472.jpg | 
+  button Slide 1 Slide 1 (current slide)
+  IMG https://images.squarespace-cdn.com/content/v1/68ec37393a746b2f1caaa3ce/bcacda88-8144-4ca1-977c-acbd7f490a2f/DSC03398.jpg | 
+  button Slide 2 Slide 2 (current slide)
+  IMG https://images.squarespace-cdn.com/content/v1/68ec37393a746b2f1caaa3ce/2e1a5c8b-24ff-45ed-947b-508125f97d62/DSC03931.jpg | 
+  button Slide 3 Slide 3 (current slide)
+  IMG https://images.squarespace-cdn.com/content/v1/68ec37393a746b2f1caaa3ce/6bc3029b-b55c-4cc5-a986-f7290a5f3bc7/DSC04173.jpg | 
+  button Slide 4 Slide 4 (current slide)
+  IMG https://images.squarespace-cdn.com/content/v1/68ec37393a746b2f1caaa3ce/074daf4f-b3f1-4ce2-a695-522c4b1bcbd3/DSC03764.jpg | 
+  button Slide 5 Slide 5 (current slide)
+  IMG https://images.squarespace-cdn.com/content/v1/68ec37393a746b2f1caaa3ce/f92db591-556c-4f86-a59b-a6bf1c7fbda2/DSC03544.jpg | 
+  button Slide 6 Slide 6 (current slide)
+  IMG https://images.squarespace-cdn.com/content/v1/68ec37393a746b2f1caaa3ce/9737ddd5-a6f5-4ceb-a104-c27f91246c1f/DSC04827.jpg | 
+  button Slide 7 Slide 7 (current slide)
+  IMG https://images.squarespace-cdn.com/content/v1/68ec37393a746b2f1caaa3ce/a231540b-4db7-4fd2-8bc7-b4edc87518a0/DSC03743.jpg | 
+  button Slide 8 Slide 8 (current slide)
+  IMG https://images.squarespace-cdn.com/content/v1/68ec37393a746b2f1caaa3ce/f821c013-206e-4189-9234-88589391ba31/DSC03472.jpg | 
+--- section 5 theme=white h=['user-items-list-section', 'full-bleed-section', 'white']
+  li "Such a fun and great experience! Me and my family enjoyed our time here! I would recommend this place to everyone!" —MB
+  h2 "Such a fun and great experience! Me and my family enjoyed our time here! I would recommend this place to everyone!"
+  li "I just love this tour. Wine was soooo good. Thanks to your guides Kaylee and Cooper and all the animals. I had a great time" —KC
+  h2 "I just love this tour. Wine was soooo good. Thanks to your guides Kaylee and Cooper and all the animals. I had a great time"
+  li "So glad we found out about this gem in our area! Fantastic experience and love the photos with Stanley, the giraffe! Our guides were fantastic, as was the wine!" —JH
+  h2 "So glad we found out about this gem in our area! Fantastic experience and love the photos with Stanley, the giraffe! Our guides were fantastic, as was the wine!"
+
+##### site/privacy.html | Privacy Policy — Saddlerock Vineyards & Safari | 
+--- section 0 theme=white h=['horizontal-alignment--center', 'vertical-alignment--middle', 'white']
+  h1 PRIVACY POLICY
+  p Effective Date: November 5, 2025 Last Updated: November 5, 2025
+  p Welcome to Saddlerock Safaris (“we,” “our,” or “us”). Your privacy matters to us. This Privacy Policy explains how we collect, use, disclose, and protect your information when you visit saddlerocksafaris.com or interact with us in any way.
+  h3 1. Information We Collect
+  p a. Personal Information When you book a safari, contact us, or sign up for updates, we may collect:
+  li Name
+  li Email address
+  li Phone number
+  li Mailing address
+  li Payment information (processed securely through third-party providers)
+  li Passport or ID details (if required for travel bookings)
+  p b. Non-Personal Information We also collect data automatically through cookies and analytics tools, including:
+  li Browser type and version
+  li IP address
+  li Device information
+  li Pages visited, time on site, and referring website
+  h3 2. How We Use Your Information
+  li Process bookings and payments
+  li Communicate about your trip or inquiries
+  li Provide customer support
+  li Send promotional materials or newsletters (opt-out anytime)
+  li Improve our website and services
+  li Comply with legal and regulatory obligations
+  h3 3. Sharing Your Information
+  p We do not sell your personal information. We may share your data only when necessary:
+  li With trusted service providers (payment processors, booking partners)
+  li To comply with laws or legal requests
+  li To protect our rights, customers, or property
+  p All third-party partners must maintain confidentiality and security of your data.
+  h3 4. Cookies & Tracking
+  p We use cookies and similar technologies to improve user experience, analyze traffic, and personalize content. You can disable cookies in your browser, though some features may not work properly without them.
+  h3 5. Data Retention
+  p We retain personal information only as long as necessary to fulfill the purposes in this policy, comply with legal requirements, or resolve disputes.
+  h3 6. Data Security
+  p We take reasonable administrative, technical, and physical safeguards to protect your data. No method of transmission or storage is 100% secure, but we strive to protect your information.
+  h3 7. Your Rights
+  p Depending on your location, you may have the right to:
+  li Access, correct, or delete your personal information
+  li Withdraw consent for data processing
+  li Request a copy of your data
+  p To exercise your rights, contact us at support@saddlerocksafaris.com
+  h3 8. International Data Transfers
+  p If you are located outside [your country], your data may be transferred and processed in countries with different data protection laws. We ensure safeguards are in place to protect your information.
+  h3 9. External Links
+  p Our site may link to external websites. We are not responsible for their content or privacy practices.
+  h3 10. Changes to This Policy
+  p We may update this Privacy Policy from time to time. The latest version will appear here with the updated date.
+  h3 11. Contact Us
+  p Saddlerock Safaris Email: support@saddlerocksafaris.com Phone: (832) 241-9266 Mailing Address: 137 Olive Branch Road, Brock TX, 76008
+
+##### site/terms.html | Terms and Conditions — Saddlerock Vineyards & Safari | 
+--- section 0 theme=white h=['horizontal-alignment--center', 'vertical-alignment--middle', 'white']
+  h1 TERMS AND CONDITIONS
+  p Last updated: JUNE 5, 2026
+  p Welcome to Saddlerock Vineyards & Safari We are pleased to offer you an exceptional wine and wildlife experience. To ensure the safety, comfort, and enjoyment of all guests, staff, and animals, we require all participants to review and agree to the following terms and conditions prior to participation in any tour or activity.
+  h3 1. Tour Overview
+  p Saddlerock Vineyards & Safaris offers two types of guided tours:
+  li Family-Friendly Tour: Suitable for all ages. Safari vehicles are not compatible with strollers or car seats. Boarding and disembarking safari vehicles involve physical movement that may present risk when holding infants. Children must remain seated and supervised by a parent or legal guardian at all times.
+  li Safari vehicles are not compatible with strollers or car seats. Boarding and disembarking safari vehicles involve physical movement that may present risk when holding infants. Children must remain seated and supervised by a parent or legal guardian at all times.
+  li Boarding and disembarking safari vehicles involve physical movement that may present risk when holding infants.
+  li Children must remain seated and supervised by a parent or legal guardian at all times.
+  li Adults-Only Tour: Exclusively for guests aged twenty-one (21) and older. This tour includes wine tastings conducted in compliance with Texas Alcoholic Beverage Commission (TABC) guidelines.
+  p Guests are responsible for ensuring they book the appropriate tour type prior to purchase.
+  h3 2. Private Tours
+  p Private tours may be arranged with a minimum of two (2) weeks’ advance notice . Custom tour requests may be submitted to support@saddlerocksafaris.com for review and scheduling.
+  h3 3. Age Restrictions
+  li Children under the age of two (2) are allowed as lap children, children two (2) and older require their own ticket on safari tours.
+  li Safari vehicles are not compatible with strollers or car seats.
+  li Boarding and disembarking safari vehicles involve physical movement that may present risk when holding infants.
+  li Children must remain seated and supervised by a parent or legal guardian at all times.
+  h3 4. waitlist
+  li To join the waitlist, guests will be asked to enter credit card information; however, the card will not be charged unless tickets are confirmed for the tour.
+  li If space becomes available, waitlisted guests will automatically be moved into confirmed tickets and the card on file will be charged. Guests will receive a minimum of 24 hours' notice before confirmation to allow time to plan their visit.
+  li Please note: if a guest remains on the waitlist and is added to the truck, the tickets become confirmed and non-refundable. To avoid being charged, guests must remove themselves from the waitlist before space becomes available. 4. Accessibility
+  li While the main lodge and facilities are wheelchair accessible, safari vehicles are not . Guests requiring accommodation or assistance should contact support@saddlerocksafaris.com in advance of booking so that reasonable arrangements may be explored.
+  h3 5. Animals and Service Animals
+  p Due to the nature of our operating environment and proximity to exotic and domestic animals:
+  li Pets, emotional support animals, and service animals are not permitted on general tours.
+  li Exceptions are limited to areas outside of animal enclosures and must be pre-approved.
+  p These restrictions are in place for the safety of both guests and wildlife.
+  h3 6. Attire and Personal Preparation
+  p Guests are advised to:
+  li Wear closed-toed shoes and clothing suitable for outdoor activity.
+  li Check weather conditions prior to arrival.
+  li Bring water, sunscreen, and hats in warm months, or jackets and gloves during colder seasons.
+  li Secure loose items prior to boarding safari vehicles.
+  h3 7. Arrival, Check-In, and Late Policy
+  li Guests must arrive no later than 30 minutes prior to departure for check-in, waiver completion, and boarding.
+  li Waivers are required for all participants and may be completed online during booking or at check-in.
+  li A valid, physical government-issued photo ID (driver’s license or passport) is required for all guests participating in wine tastings. Digital copies are not accepted.
+  li Guests who no-show or arrive more than 15 minutes past departure time forfeit their ticket.
+  h3 8. Weather Policy
+  p Because weather conditions in Texas can be variable:
+  li Light Rain: Tours operate as scheduled. Guests may opt to reschedule but are not eligible for refunds.
+  li Severe Weather: If management determines that conditions are unsafe, tours will be refunded or rebooked . Guests who choose to rebook will receive a 10% credit redeemable toward wine or merchandise at the lodge following their tour.
+  li Guests who choose to rebook will receive a 10% credit redeemable toward wine or merchandise at the lodge following their tour.
+  h3 9. Cancellation Policy
+  li 14+ days before your tour: Eligible for a full refund, or you may choose to rebook and receive a 10% lodge credit. Taxes and fees are non refundable.
+  li Within 7 days of your tour: Non-refundable, but we can reschedule your tour for another date.
+  li Within 3 days of your tour: 50% rescheduling fee
+  li Same-day cancellations, no-shows, or early departures: No refunds will be issued.
+  h3 10. Food and Beverage Policy
+  li Outside food and beverages are not permitted on safari vehicles or near animals.
+  li Animal feed and wine tastings (for adults-only tours) are provided by Saddlerock Vineyards & Safaris.
+  li Light snacks may be available during select tours or at the lodge.
+  h3 11. Photography and Media Policy
+  li Guests may take personal photographs and videos during tours.
+  li Commercial or professional photography , including drone use, requires written approval from management. Requests may be submitted to support@saddlerocksafaris.com and will be reviewed individually.
+  li Requests may be submitted to support@saddlerocksafaris.com and will be reviewed individually.
+  li By entering the premises, guests grant permission for Saddlerock Vineyards & Safaris to use their image or likeness in promotional materials, without compensation.
+  h3 12. Gift Cards
+  p E-gift cards will be available for online purchase and redemption in the near future.
+  h3 13. Restroom Access
+  p Restrooms are available at the lodge before tours depart. During the approximately 90-minute safari , restroom access is provided during the 30-minute tasting stop .
+  h3 14. Guest Code of Conduct
+  p All guests are expected to conduct themselves respectfully and responsibly.
+  p Guests must:
+  li Follow all verbal and written instructions from guides or staff.
+  li Remain seated while vehicles are in motion and keep arms, hands, and belongings inside at all times.
+  li Treat all animals, staff, and fellow guests with respect.
+  li Refrain from disruptive, unsafe, or disrespectful behavior.
+  li Consume alcoholic beverages responsibly.
+  li Comply with all property signage and safety instructions.
+  p Saddlerock Vineyards & Safaris reserves the right to remove any guest from a tour or the property, without refund, for behavior deemed unsafe, intoxicated, or in violation of these policies.
+  h3 15. Safety Policy
+  li Participation is at each guest’s own risk.
+  li Guests must use handrails when boarding or disembarking vehicles.
+  li Climbing fences, entering restricted areas, or feeding animals without direction is prohibited.
+  li Saddlerock Vineyards & Safaris staff may terminate a tour if guest conduct compromises safety or animal welfare.
+  h3 16. Liability Waiver
+  p By purchasing a ticket and participating in any activity at Saddlerock Vineyards & Safaris, guests acknowledge and agree that:
+  li Participation may involve inherent risks including, but not limited to, exposure to animals, uneven terrain, and movement of vehicles.
+  li Saddlerock Vineyards & Safaris, its owners, employees, and affiliates shall not be held liable for any injury, loss, or damage to persons or property, except in cases of gross negligence or willful misconduct.
+  li Guests voluntarily assume all risks associated with their participation.
+  h3 17. Property Rules
+  li Littering, vandalism, or damage to property or equipment is prohibited.
+  li Smoking and vaping are allowed only in designated areas .
+  li Guests are financially responsible for damage caused by negligence or misconduct.
+  h3 18. Acceptance of Terms
+  p By purchasing a ticket, checking in, or participating in any Saddlerock Vineyards & Safaris activity, you confirm that you have read, understood, and agree to these Terms, Conditions, and Code of Conduct .
+  p Failure to comply with these policies may result in immediate removal from the property without refund.
+
+##### site/the-experience.html | The Experience — Saddlerock Vineyards & Safari | 
+--- section 0 theme=black h=['vertical-alignment--middle', 'has-background', 'black']
+  IMG https://images.squarespace-cdn.com/content/v1/68ec37393a746b2f1caaa3ce/380fccc5-e090-447b-aa47-e56670968491/DSC03676.jpg | 
+  h1 the experience
+  p Where the Texas hill country opens into something wilder. A living landscape of rare animals, storied wine, and unhurried wonder.
+  A /tours | Book now
+--- section 1 theme=white h=['horizontal-alignment--center', 'vertical-alignment--middle', 'white']
+  h2 Born in malibu
+  h4 Our Story
+  h2 rooted in texas
+  p Saddlerock Ranch began as a legendary California winery nestled in the Santa Monica Mountains. That spirit of land, legacy, and living well now finds its fullest expression on the Texas plains. A place where open skies meet extraordinary wildlife, and every visit becomes a chapter worth telling.
+  IMG https://images.squarespace-cdn.com/content/v1/68ec37393a746b2f1caaa3ce/3022448b-a695-4e4c-af27-3a86cc938b4d/IMG_0798.PNG | 
+--- section 2 theme=white h=['horizontal-alignment--center', 'vertical-alignment--middle', 'white']
+  IMG https://images.squarespace-cdn.com/content/v1/68ec37393a746b2f1caaa3ce/f611a135-d0ff-417f-8126-aa475f5c04b2/DSC04747.jpg | 
+  h4 a journey through the wild
+  p Board your guided safari vehicle and set out across sweeping terrain where exotic and native animals roam in their natural habitat. This isn't a zoo, it's a living ecosystem, curated for discovery and designed to inspire awe at every turn.
+  p Guided Safari Drives
+  p Expert naturalist guides lead each excursion, sharing the stories behind every species and the land they inhabit.
+  p Intimate Group Sizes
+  p Small, curated groups ensure an unhurried, personal experience, never a crowd, always a connection.
+  p All Ages Wonder
+  p From children experiencing wildlife for the first time to seasoned travelers, the safari moves everyone equally.
+--- section 3 theme= h=['content-width--wide', 'horizontal-alignment--center', 'vertical-alignment--middle']
+  h1 Faces Of The Ranch
+  p From the gentle to the grand, Saddlerock is home to a remarkable collection of animals, each with a name, a personality, and a story that guides love to share.
+--- section 4 theme= h=['content-width--wide', 'horizontal-alignment--center', 'vertical-alignment--middle']
+  IMG https://images.squarespace-cdn.com/content/v1/68ec37393a746b2f1caaa3ce/ed5a8b44-b4d3-426d-836f-9e9a359b6d41/PBA_6280.jpg | 
+  IMG https://images.squarespace-cdn.com/content/v1/68ec37393a746b2f1caaa3ce/775a897f-5edb-473b-8f4b-3c7b7d19a553/File433.jpg | 
+  IMG https://images.squarespace-cdn.com/content/v1/68ec37393a746b2f1caaa3ce/3d0efa87-e1e5-4150-adb1-5603ff4f3b49/DSC03682.jpg | 
+  IMG https://images.squarespace-cdn.com/content/v1/68ec37393a746b2f1caaa3ce/9ba83c48-f870-42cd-a6fc-7464a4372860/PBA_6342.jpg | 
+  IMG https://images.squarespace-cdn.com/content/v1/68ec37393a746b2f1caaa3ce/322ce339-2792-43ad-bb56-f9f4b45b25e4/DSC03431.jpg | 
+  IMG https://images.squarespace-cdn.com/content/v1/68ec37393a746b2f1caaa3ce/dff25e82-9286-4111-8ad3-50922d739af8/DSC03482.jpg | 
+  IMG https://images.squarespace-cdn.com/content/v1/68ec37393a746b2f1caaa3ce/96467bab-ddd1-4a2c-819f-7ddfd3958c5f/DSC03420+%281%29.jpg | 
+  IMG https://images.squarespace-cdn.com/content/v1/68ec37393a746b2f1caaa3ce/ad854c42-d1bc-4877-957b-2a4e13081c1b/Baby+black+buck.jpg | 
+  IMG https://images.squarespace-cdn.com/content/v1/68ec37393a746b2f1caaa3ce/2d5ab25d-c487-46da-9c9c-1b254db71362/PBA_6370.jpg | 
+  IMG https://images.squarespace-cdn.com/content/v1/68ec37393a746b2f1caaa3ce/3f3ec308-e119-41ab-865e-dea89e1dcf67/DSC01476.JPG | 
+  IMG https://images.squarespace-cdn.com/content/v1/68ec37393a746b2f1caaa3ce/5c7e053d-8efd-45d4-b154-595d861df53a/IMG_1881.jpeg | 
+  IMG https://images.squarespace-cdn.com/content/v1/68ec37393a746b2f1caaa3ce/16b281bf-0502-47ea-86a3-2771f49334ed/IMG_6977.PNG | 
+  IMG https://images.squarespace-cdn.com/content/v1/68ec37393a746b2f1caaa3ce/ed5a8b44-b4d3-426d-836f-9e9a359b6d41/PBA_6280.jpg | 
+  IMG https://images.squarespace-cdn.com/content/v1/68ec37393a746b2f1caaa3ce/775a897f-5edb-473b-8f4b-3c7b7d19a553/File433.jpg | 
+  IMG https://images.squarespace-cdn.com/content/v1/68ec37393a746b2f1caaa3ce/3d0efa87-e1e5-4150-adb1-5603ff4f3b49/DSC03682.jpg | 
+  IMG https://images.squarespace-cdn.com/content/v1/68ec37393a746b2f1caaa3ce/9ba83c48-f870-42cd-a6fc-7464a4372860/PBA_6342.jpg | 
+  IMG https://images.squarespace-cdn.com/content/v1/68ec37393a746b2f1caaa3ce/322ce339-2792-43ad-bb56-f9f4b45b25e4/DSC03431.jpg | 
+  IMG https://images.squarespace-cdn.com/content/v1/68ec37393a746b2f1caaa3ce/dff25e82-9286-4111-8ad3-50922d739af8/DSC03482.jpg | 
+  IMG https://images.squarespace-cdn.com/content/v1/68ec37393a746b2f1caaa3ce/96467bab-ddd1-4a2c-819f-7ddfd3958c5f/DSC03420+%281%29.jpg | 
+  IMG https://images.squarespace-cdn.com/content/v1/68ec37393a746b2f1caaa3ce/ad854c42-d1bc-4877-957b-2a4e13081c1b/Baby+black+buck.jpg | 
+  IMG https://images.squarespace-cdn.com/content/v1/68ec37393a746b2f1caaa3ce/2d5ab25d-c487-46da-9c9c-1b254db71362/PBA_6370.jpg | 
+  IMG https://images.squarespace-cdn.com/content/v1/68ec37393a746b2f1caaa3ce/3f3ec308-e119-41ab-865e-dea89e1dcf67/DSC01476.JPG | 
+  IMG https://images.squarespace-cdn.com/content/v1/68ec37393a746b2f1caaa3ce/5c7e053d-8efd-45d4-b154-595d861df53a/IMG_1881.jpeg | 
+  IMG https://images.squarespace-cdn.com/content/v1/68ec37393a746b2f1caaa3ce/16b281bf-0502-47ea-86a3-2771f49334ed/IMG_6977.PNG | 
+--- section 5 theme=white h=['horizontal-alignment--center', 'vertical-alignment--middle', 'white']
+  h2 Your Adventure Begins Here
+  p Whether you're planning a private event, a family outing, or a moment you'll carry with you forever. Saddlerock Safari is ready to welcome you. Reach out to begin planning your visit.
+  A /contact | contact us
+
+##### site/tours.html | Tours | Book Your Adventure Today — Saddlerock Vineyards & Safari | Discover guided vineyard and animal safari tours at Saddlerock Vineyards. Perfect for families and wine enthusiasts seeking unique experiences.
+--- section 0 theme=dark h=['vertical-alignment--middle', 'has-background', 'dark']
+  IMG https://images.squarespace-cdn.com/content/v1/68ec37393a746b2f1caaa3ce/e0179958-00ee-47af-ac97-b9a82a17cdf8/DSC03840.jpg | 
+  h1 TOURS
+--- section 1 theme= h=['content-width--wide', 'horizontal-alignment--center', 'vertical-alignment--middle']
+  h1 WHAT TOURS DO WE OFFER
+  h1 WHAT TOURS DO WE OFFER WHAT TOURS DO WE OFFER
+--- section 2 theme=white h=['horizontal-alignment--center', 'vertical-alignment--middle', 'white']
+  h2 Choose your tour
+  IMG https://images.squarespace-cdn.com/content/v1/68ec37393a746b2f1caaa3ce/ae3be249-4d03-4ec4-8fae-c8918f20b48b/DSC03642.jpg | 
+  h3 saddlerock family experience
+  p Family Inclusive Safari Experience
+  p All Ages + Animal Focused
+  p 10AM Select Dates
+  A https://saddlerockvineyardsandsafari70.rezdy.com/731664/saddlerock-family-experience | Book now
+  p The Saddlerock Family Experience is a 90-minute version of our classic Saddlerock Safari, designed for families and guests under 21. Wine pours available for adult guests 21+. Enjoy the same scenic route through the vineyards with opportunities to see and interact with our resident animals.
+  p Children under 2 are considered lap children and do not require a ticket. Children aged 2 and older will need their own ticket. Family Experience tours are offered at 10:00 AM on select dates, providing a fun and family-friendly way to explore Saddlerock.
+  IMG https://images.squarespace-cdn.com/content/v1/68ec37393a746b2f1caaa3ce/302cc936-f73f-4fe4-8a87-6814932acaba/DSC04021.jpg | 
+  h3 saddlerock experience
+  p 21+ Adult Only Wine Safari
+  p Wine Tastings + Full Experience
+  p Multiple Times Daily
+  A https://saddlerockvineyardsandsafari70.rezdy.com/731663/saddlerock-experience | Book now
+  IMG https://images.squarespace-cdn.com/content/v1/68ec37393a746b2f1caaa3ce/32e763de-11a6-485e-b0a2-031c1e66d54b/DSC03781.jpg | 
+  p The Saddlerock Experience is our signature 90-minute wine safari, designed exclusively for guests aged 21 and over. Enjoy a guided adventure through the scenic vineyards, meet our resident animals, and stop for tastings of Saddlerock wines along the way.
+  p This experience follows the same route as our family tour but includes wine pours for adult guests. Saddlerock Experience tours are offered at multiple times on select dates, providing a relaxed and memorable way to explore the beauty of the vineyard.
+  h3 private tours
+  p All Ages Private Safari
+  p Elevated Offerings + Intimate Experience
+  p Standard private tour time 4:30–6:00 PM.
+  A mailto:support@saddlerocksafaris.com? | Request tour
+  p Saddlerock private tours include 90 minutes of an elevated, intimate experience with your own dedicated guide . Go behind the scenes for a barn visit, enjoy extended one-on-one giraffe feeding with Stanley, and get a keeper Q&A you won't find on any other tour. Ideal for date nights, celebrations, and corporate VIPs.
+  p Private tours may be arranged with a minimum of two weeks’ advance notice. Earlier start times are available, pending availability. Tour requests can be submitted to support@saddlerocksafaris.com for review and scheduling. Private truck pricing starts at $1,170 per truck before tax + 18% gratuity and can accommodate up to 20 guests.
+  A mailto:support@saddlerocksafaris.com?subject=Private%20Tour%20Inquiry | support@saddlerocksafaris.com
+--- section 3 theme= h=['content-width--wide', 'horizontal-alignment--center', 'vertical-alignment--middle']
+  IMG https://images.squarespace-cdn.com/content/v1/68ec37393a746b2f1caaa3ce/73d48f3f-5556-45e8-9f45-6dcdb2ddd420/Safari+Tour+Comparison+Chart.png | 
+--- section 4 theme= h=['content-width--wide', 'horizontal-alignment--center', 'vertical-alignment--middle']
+  h2 Reedem Gift Card Here
+  A https://saddlerockvineyardsandsafari70.rezdy.com/redeem | REDEEM VOUCHER
+
+##### site/transport-partners.html | Transport Partners — Saddlerock Vineyards & Safari | 
+--- section 0 theme=white h=['horizontal-alignment--center', 'vertical-alignment--middle', 'white']
+  h1 partner with us
+  p Looking for a trusted transportation partnership opportunity in Texas? Saddlerock Safari is actively seeking shuttle services, luxury transportation providers, party bus companies, charter services, and event transportation vendors to partner with one of the fastest-growing safari and entertainment destinations in Waco, TX. With year-round events, private experiences, weddings, tours, and group bookings, Saddlerock Safari creates ongoing opportunities for transportation companies to expand their reach, increase bookings, and connect with new customers. If your company provides reliable guest transportation services in Central Texas, we invite you to apply today and become an official Saddlerock Safari transportation partner.
+--- section 1 theme= h=['content-width--wide', 'horizontal-alignment--center', 'vertical-alignment--middle']
+   IFRAME {'src': 'https://api.leadconnectorhq.com/widget/form/bh35qVWHh2rh46FoXaOY', 'style': 'width:100%;height:100%;border:none;border-radius:4px', 'id': 'inline-bh35qVWHh2rh46FoXaOY', 'data-layout': "{'id':
+
+##### site/winemenu.html | Wine Menu — Saddlerock Vineyards & Safari | 
+--- section 0 theme=white h=['vertical-alignment--middle', 'has-background', 'white']
+  IMG https://images.squarespace-cdn.com/content/v1/68ec37393a746b2f1caaa3ce/7ffe0ec9-a86b-4e15-8ab9-a68eae5318b0/PBA_1051.jpg | 
+  h1 grab a glass.
+--- section 1 theme=white h=['horizontal-alignment--center', 'vertical-alignment--middle', 'white']
+  h1 Now pouring
+  A /tours | READY TO TASTE?
+--- section 2 theme=white h=['horizontal-alignment--center', 'vertical-alignment--middle', 'white']
+  IMG https://images.squarespace-cdn.com/content/v1/68ec37393a746b2f1caaa3ce/c0382586-e368-4ff1-aabb-f847b7d42fd1/DSC03550.jpg | 
+  h2 Thoughtfully sourced, Perfectly paired
+  A /tours | Experience Saddlerock >
