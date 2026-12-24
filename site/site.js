@@ -14,70 +14,44 @@
     ['thomson-gazelle', 'Thomson gazelle'], ['gemsbok', 'Gemsbok'], ['giraffe', 'Giraffe'], ['mini-mule', 'Mini mule'],
     ['miniature-pony', 'Miniature pony'], ['brahman-cow', 'Brahman cow'], ['zonkey', 'Z-Donk or Zonkey'],
   ];
-  $('#cast').innerHTML = cast.map(([f, n]) => `<li><img src="img/animals/${f}.webp" alt="" loading="lazy"><h4>${n}</h4></li>`).join('');
+  $('#cast').innerHTML = cast.map(([f, n]) => `<li><img src="img/animals/${f}.webp" alt="" loading="lazy"><span class="mono">${n}</span></li>`).join('');
 
-  // Wavy scrolling headlines
-  const NS = 'http://www.w3.org/2000/svg';
-  const waves = $$('.wave').map((el, i) => {
-    let d = 'M-1400 130', x = -1400;
-    for (let k = 0; k < 9; k++, x += 350) d += ` q175 ${k % 2 ? 100 : -100} 350 0`;
-    el.innerHTML = `<svg viewBox="0 0 1400 260" role="heading" aria-level="2" aria-label="${el.dataset.text}"><path id="wv${i}" d="${d}" fill="none"/><text aria-hidden="true"><textPath href="#wv${i}"></textPath></text></svg>`;
-    const tp = $('textPath', el), unit = el.dataset.text.toUpperCase() + '\u00a0\u00a0';
-    tp.textContent = unit.repeat(8);
-    return { el, tp, unit, w: 0, off: 0 };
-  });
-  const drawWaves = dt => {
-    for (const v of waves) {
-      if (!v.el.offsetParent) continue;
-      if (!v.w) {
-        v.w = v.tp.getComputedTextLength() / 8;
-        if (!v.w) continue;
-      }
-      v.off = (v.off + dt * .05) % v.w;
-      v.tp.setAttribute('startOffset', -v.off);
-    }
-  };
-  let last = 0;
-  const tick = t => { drawWaves(Math.min(t - last, 60)); last = t; requestAnimationFrame(tick); };
-  document.fonts?.ready.then(() => waves.forEach(v => v.w = 0));
-  if (!still) requestAnimationFrame(tick);
-
-  // Hero video
-  const vid = $('#herovid'), vb = $('#vidbtn');
-  let paused = still;
-  const playHero = () => {
-    if (!paused && vid.offsetParent) vid.play().catch(() => {}); else vid.pause();
+  // Ranch film on the home page: plays only while it is on screen
+  const vid = $('#film'), vb = $('#vidbtn');
+  let paused = still, seen = false;
+  const playFilm = () => {
+    if (!paused && seen && vid.offsetParent) vid.play().catch(() => {}); else vid.pause();
     vb.textContent = paused ? 'Play video' : 'Pause video';
   };
-  vb.addEventListener('click', () => { paused = !paused; playHero(); });
+  vb.addEventListener('click', () => { paused = !paused; playFilm(); });
+  new IntersectionObserver(e => { seen = e[e.length - 1].isIntersecting; playFilm(); }, { threshold: .2 }).observe(vid);
 
   // Pages: the address after # picks the page
-  const pages = $$('[data-page]'), html = document.body;
+  const pages = $$('[data-page]');
   const show = first => {
     const want = location.hash.slice(1);
     const page = pages.find(p => p.dataset.page === want) || pages[0];
     pages.forEach(p => p.hidden = p !== page);
-    html.classList.toggle('solid', page.classList.contains('pad'));
-    closeMenu();
-    $$('nav a').forEach(a => {
+    document.body.classList.toggle('solid', page.classList.contains('pad'));
+    setMenu(false);
+    $$('#nav a, .side a').forEach(a => {
       if (a.getAttribute('href') === '#' + page.dataset.page) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current');
     });
-    playHero();
-    drawWaves(0);
+    playFilm();
     if (!first) { scrollTo(0, 0); $('#content').focus({ preventScroll: true }); }
   };
 
   // Menu
-  const menu = $('#menu'), stay = $('#stay');
-  const setMenu = open => { root.classList.toggle('open', open); menu.setAttribute('aria-expanded', open); menu.textContent = open ? 'Close' : 'Menu'; };
-  const closeMenu = () => { setMenu(false); stay.open = false; };
-  menu.addEventListener('click', () => setMenu(!root.classList.contains('open')));
-  addEventListener('keydown', e => { if (e.key === 'Escape') closeMenu(); });
-  document.addEventListener('click', e => {
-    if (!stay.contains(e.target)) stay.open = false;
-    const a = e.target.closest('nav a[href^="#"], .logo');
-    if (a) closeMenu();
-  });
+  const menu = $('#menu'), nav = $('#nav');
+  const setMenu = open => {
+    root.classList.toggle('open', open);
+    menu.setAttribute('aria-expanded', open);
+    for (const el of [$('header'), $('#content'), $('footer')]) el.inert = open;
+  };
+  menu.addEventListener('click', () => { setMenu(true); $('#close').focus(); });
+  $('#close').addEventListener('click', () => { setMenu(false); menu.focus(); });
+  addEventListener('keydown', e => { if (e.key === 'Escape' && root.classList.contains('open')) { setMenu(false); menu.focus(); } });
+  nav.addEventListener('click', e => { if (e.target.closest('a[href^="#"]')) setMenu(false); });
   $('#skip').addEventListener('click', e => { e.preventDefault(); $('#content').focus(); });
 
   // Photo and review scrollers
