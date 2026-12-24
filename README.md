@@ -7,4 +7,4 @@ Each page is an `<article data-page="...">` in `index.html`, opened by its `#nam
 
 Bookings, gift cards and vouchers link to Rezdy; the transport partner form links to LeadConnector. The contact form prepares an email for the visitor to send; it does not send anything itself.
 
-Colours and type follow the Saddlerock brand package in Canva. Its fonts (Oaxaca, Gilmer, Calling Code) are licensed, so the site uses the closest free ones: Outfit for Gilmer and DM Mono for Calling Code. The colours are listed at the top of `site.css`.
+Colours and type follow the Saddlerock brand package in Canva. Oaxaca belongs to the wine and beer brand and is not used for the safari. Gilmer and Calling Code are licensed, so the site uses the closest free ones: Outfit for Gilmer and DM Mono for Calling Code. The colours are listed at the top of `site.css`.
