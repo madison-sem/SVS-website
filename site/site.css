@@ -75,6 +75,7 @@ cite{font-style:normal}
 .split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,7vw,120px);align-items:center}
 .split h2{margin-bottom:24px}.split .btn{margin-top:28px}
 .btn+.btn{margin-left:10px}
+.btnrow{display:flex;flex-wrap:wrap;gap:14px}.btnrow .btn{margin:0}
 .split.top{align-items:start}
 .ph{width:100%;aspect-ratio:4/5;object-fit:cover}
 .head{display:flex;justify-content:space-between;align-items:end;gap:20px 48px;flex-wrap:wrap;margin-bottom:clamp(28px,4vw,56px)}
